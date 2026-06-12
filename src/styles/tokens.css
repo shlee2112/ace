@@ -1,0 +1,11 @@
+:root {
+  /* Ace glow colors — HSL triplets, no `hsl()` wrapper.
+     The shader parser regex expects exactly this format; wrapping in hsl()
+     or using hex makes the glow silently fall back to black. */
+  --ai-100: 215 100% 76%;   /* light blue */
+  --ai-200: 220 100% 72%;   /* medium blue */
+  --ai-400: 254 100% 60%;   /* purple */
+
+  /* Face palette (used directly in SVG, not via CSS vars) */
+  /* eyes/mouth: #6333FF, shades-secondary: #9270FF, gradient: white → #F9F9F9 → #E0E0E0 */
+}
